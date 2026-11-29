@@ -15,6 +15,7 @@ Ler ESTE arquivo no início de cada sessão. Não reler PDFs inteiros: usar proj
 - Rótulos de distrator: TROCA · COMPETÊNCIA · NÚMERO · ABSOLUTO · META · REVOGADA.
 - Um capítulo por doc próprio (Claude Docs). Usuário pediu (25/11/2026): seguir um capítulo atrás do outro, em sequência, sem pedir confirmação ("pode permitir tudo").
 - Pílulas diárias (tarefa agendada) salvas em claude/pilulas/.
+- GitHub (pedido do usuário, 29/11/2026): todo capítulo novo também vai para o repo como `capitulos/cap-NN-tema.md`. Fluxo: escrever cada seção primeiro num arquivo local .md, enviar a mesma seção ao doc, e no fim commitar o .md junto com o índice. Backlog Parte 0 + Caps 1–22 ainda NÃO exportado (export do doc vem em base64 no contexto, ~32 KB/cap).
 
 ## Normas conferidas (24/11/2026)
 - Lei 5.905/73 · Lei 7.498/86 · Dec. 94.406/87 · Res. COFEN 564/2017 (ética) — vigentes.
