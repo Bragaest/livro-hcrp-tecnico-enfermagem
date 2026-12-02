@@ -143,6 +143,12 @@ Parte V: Simulados 1–3 (35/5/5/5) · MEMOREX de Véspera · Apêndices (normas
   - Aviso para revisão: Caps. 15 e 17 foram escritos antes da Lei 15.516/2026 ser checada — conferir se citam a Lei 12.845 na redação antiga (§2º "preservar"; DNA pelo IML).
 - MEMOREX I (fechamento da Parte I): CONCLUÍDO (01/12/2026) — https://claude.ai/artifact/8Zz7cojTeLVdCa3Ffcc1YF — síntese sem dado novo: mapa dos 22 caps + Mód. A/B (213 q, gabaritos e links), MX-1 a MX-7 por bloco, tabela de competência técnico × enfermeiro, divergências abertas. Arquivo: capitulos/memorex-i-parte-i.md.
   - Todos os números vêm dos itens "conferidos" deste índice; nada foi reconferido na web nesta sessão. Selo por capítulo não consta do índice e ficou fora do mapa.
-- PRÓXIMO: Cap. 23 (Parte II — Português: Interpretação de texto e significação das palavras).
+- Cap. 23 (Português — Interpretação e significação): CONCLUÍDO (01/12/2026) — https://claude.ai/artifact/LHReECJfeXGPgFcAgMYG14 — 14 pegadinhas, 8 q, gab. A D B E C E B D. Selo ALTA (estimativa). Texto-base autoral (passagem de plantão). Arquivo: capitulos/cap-23-interpretacao-significacao.md.
+  - Edital (Projeto): Português itens 1 "Interpretação de Texto" e 2 "Significação das palavras: sinônimos, antônimos, sentido próprio e figurado". Estilo observado nas provas IBFC/EBSERH 2019–2020 do Projeto: afirmativas I/II/III, sentido de conectivo ("para" = finalidade), função das aspas.
+  - Decreto 6.583/2008 (Planalto): efeitos desde 01/01/2009; coexistência até 31/12/2015 (Decreto 7.875/2012); Base IX 9º acento diferencial caiu em para/pela/pelo/polo; 6º pôde obrigatório, dêmos/fôrma facultativos; Base VIII 3º pôr; Base IX 7º creem/leem/veem/deem, 8º enjoo/voo.
+  - TJSC "Emprego de parônimos": aferir/auferir, delatar/dilatar, discriminar/descriminar, iminente/eminente, infligir/infringir, retificar/ratificar, tráfego/tráfico, latente/patente.
+  - Rótulos adaptados ao Português: TROCA (sentido/conectivo), ABSOLUTO (generalização), NÚMERO (dado do texto), REVOGADA (grafia pré-Acordo), COMPETÊNCIA (voz do autor × fonte citada).
+  - NÃO conferido: definições de tipologia, figuras, pressuposto e quadro de conectivos (gramática tradicional, sem leitura de obra específica); Base X e Nota Explicativa do Acordo; homônimos e parônimos fora da lista do TJSC.
+- PRÓXIMO: Cap. 24 (Português — Ortografia oficial, acentuação e pontuação).
 - GitHub: repo privado Bragaest/livro-hcrp-tecnico-enfermagem criado e sincronizado (25/11/2026).
 - Graphify: workspace "rafael-s-workspace-15ab45" (Free), 0 repositórios. Bloqueio: usuário habilitar o repo em app.graphify.com.
