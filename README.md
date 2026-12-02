@@ -141,6 +141,8 @@ Parte V: Simulados 1–3 (35/5/5/5) · MEMOREX de Véspera · Apêndices (normas
   - Lei 10.778/2003 (Planalto): art. 1º indícios ou confirmação, serviços públicos e privados; §4º polícia 24 h (Lei 13.931/2019); art. 3º sigilo + pú identificação excepcional. Dec. 7.958/2013 (Câmara): art. 2º diretrizes; art. 4º II prontuário (a–f), III termos, IV vestígios → perícia oficial c/ cadeia de custódia; §2º idoneidade e rastreamento; não diz quem coleta. Port. Interm. 288/2015 remete à NT 2015.
   - NÃO conferido: Anexo I da Res. 556 (PDF escaneado) e Anexos II–III; texto da Res. 581/2018; NT MS/MJ/SPM 2015 (técnica de coleta, embalagem, prazos, profilaxias — fora do capítulo); vigência atual da Port. 288/2015; veto ao art. 3º da Lei 15.516/2026.
   - Aviso para revisão: Caps. 15 e 17 foram escritos antes da Lei 15.516/2026 ser checada — conferir se citam a Lei 12.845 na redação antiga (§2º "preservar"; DNA pelo IML).
-- PRÓXIMO: MEMOREX I (fechamento da Parte I — Caps. 1–22 + Mód. A/B). Depois: Cap. 23 (Português — Interpretação/significação).
+- MEMOREX I (fechamento da Parte I): CONCLUÍDO (01/12/2026) — https://claude.ai/artifact/8Zz7cojTeLVdCa3Ffcc1YF — síntese sem dado novo: mapa dos 22 caps + Mód. A/B (213 q, gabaritos e links), MX-1 a MX-7 por bloco, tabela de competência técnico × enfermeiro, divergências abertas. Arquivo: capitulos/memorex-i-parte-i.md.
+  - Todos os números vêm dos itens "conferidos" deste índice; nada foi reconferido na web nesta sessão. Selo por capítulo não consta do índice e ficou fora do mapa.
+- PRÓXIMO: Cap. 23 (Parte II — Português: Interpretação de texto e significação das palavras).
 - GitHub: repo privado Bragaest/livro-hcrp-tecnico-enfermagem criado e sincronizado (25/11/2026).
 - Graphify: workspace "rafael-s-workspace-15ab45" (Free), 0 repositórios. Bloqueio: usuário habilitar o repo em app.graphify.com.
